@@ -1,0 +1,15 @@
+# Nada de instalador aqui dentro.
+#
+# Arquivo em repositório do GitHub tem limite de 100 MB, e o instalador do
+# Peregrino Sync Studio passa bem disso. Ele vai como anexo de Release, que
+# aceita até 2 GB. Um commit com o .exe seria rejeitado no push — depois de
+# subir centenas de megabytes.
+*.exe
+*.zip
+*.7z
+
+# Chave privada nunca entra aqui. Esta linha é redundante com o cuidado de
+# quem opera, e é exatamente por isso que ela fica escrita.
+*.pem
+*.key
+*_PRIVATE_*
